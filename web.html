@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveLux Car Showroom</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff3c00;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff3c00;
+}
+
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1500&q=80')
+    center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:10px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ff3c00;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:36px;
+    color:#111;
+}
+
+.cars{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.car-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.car-card:hover{
+    transform:translateY(-8px);
+}
+
+.car-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.car-info{
+    padding:20px;
+}
+
+.car-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#ff3c00;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.features{
+    list-style:none;
+    margin-top:10px;
+}
+
+.features li{
+    padding:5px 0;
+}
+
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+.contact form{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+.contact button{
+    background:#ff3c00;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#000;
+    color:#ccc;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:38px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">DriveLux</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Luxury Cars For Every Journey</h1>
+        <p>Discover premium vehicles at unbeatable prices.</p>
+        <a href="#cars" class="btn">Explore Cars</a>
+    </div>
+</section>
+
+<section class="section" id="cars">
+    <h2 class="section-title">Featured Cars</h2>
+
+    <div class="cars">
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=900&q=80" alt="">
+            <div class="car-info">
+                <h3>BMW X5</h3>
+                <div class="price">$65,000</div>
+                <ul class="features">
+                    <li>✔ Automatic</li>
+                    <li>✔ Petrol</li>
+                    <li>✔ Premium Interior</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="">
+            <div class="car-info">
+                <h3>Mercedes C-Class</h3>
+                <div class="price">$58,000</div>
+                <ul class="features">
+                    <li>✔ Automatic</li>
+                    <li>✔ Turbo Engine</li>
+                    <li>✔ Luxury Design</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=80" alt="">
+            <div class="car-info">
+                <h3>Audi A6</h3>
+                <div class="price">$60,000</div>
+                <ul class="features">
+                    <li>✔ Automatic</li>
+                    <li>✔ Leather Seats</li>
+                    <li>✔ Smart Navigation</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=80" alt="Showroom">
+
+        <div class="about-text">
+            <h3>DriveLux Showroom</h3>
+            <br>
+            <p>
+                We offer a wide range of luxury and performance vehicles.
+                Our mission is to help customers find the perfect car with
+                exceptional service, financing options, and expert guidance.
+            </p>
+            <br>
+            <p>
+                With years of experience in the automotive industry,
+                DriveLux is trusted by thousands of satisfied customers.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <h2 class="section-title" style="color:white;">Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Inquiry</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 DriveLux Car Showroom. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
